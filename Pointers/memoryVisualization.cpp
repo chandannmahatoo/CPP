@@ -19,3 +19,17 @@ int main(){
         std::cout << "byte[" << i << "] = 0x" << std::hex << (int)p[i] << std::dec << "\n";
     return 0;
 }
+
+/*
+Output: 
+x          = 42
+&x         = 0x16d1767b8
+sizeof(x)  = 4
+sizeof(&x) = 8
+
+
+byte[0] = 0x2a
+byte[1] = 0x0
+byte[2] = 0x0
+byte[3] = 0x0
+*/
