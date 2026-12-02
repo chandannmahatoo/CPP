@@ -11,6 +11,11 @@ int main(){
   cout << "sizeof(&x) = " << sizeof(&x) << endl;
 
   cout << endl;
+
+  int *m = &x;
+  cout << "P: " << m << endl;
+  cout << "M = Address of X : " << bool(m == &x) << endl;
+
   cout << endl;
 
   // Inspect bytes
